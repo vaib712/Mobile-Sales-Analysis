@@ -2,7 +2,7 @@
 
 An end-to-end business intelligence project that analyzes mobile phone sales transactions across India using **Power BI** — from raw data cleaning to an interactive dashboard covering brand performance, city-wise demand, payment behavior, and customer satisfaction.
 
-[Dashboard Preview] (<Motorola_Sales/Mobile-Sales-Analysis/Mobile_Sales_Dashboard.png>)
+![Dashboard Preview](Mobile_Sales_Dashboard.png)
 ---
 
 ## 🎯 Project Overview
